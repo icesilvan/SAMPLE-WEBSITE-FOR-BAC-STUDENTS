@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balayan Cultural Express | Local Digital Bulletin</title>
+    <style>
+        /* CSS RESET & BASE STYLES */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #212529;
+            line-height: 1.6;
+        }
+
+        /* 1. HEADER & GLOBAL NAVIGATION */
+        header {
+            background-color: #1b4332;
+            color: #ffffff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header .logo {
+            font-size: 1.2rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+        header nav a {
+            color: #d8f3dc;
+            text-decoration: none;
+            margin-left: 1.2rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        header nav a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        /* 2. HERO SECTION (Z-Pattern Focus) */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 4rem 5%;
+            text-align: left;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.8rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin-bottom: 1.5rem;
+            color: #e9ecef;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: #2d6a4f;
+            color: white;
+            padding: 0.8rem 1.6rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .cta-btn:hover {
+            background-color: #40916c;
+        }
+
+        /* 3. MAIN CONTENT CONTAINER (2-Column Desktop Grid) */
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+            padding: 2.5rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* MAIN ARTICLE COLUMN */
+        .main-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .main-content h2 {
+            color: #1b4332;
+            margin-bottom: 1rem;
+            border-bottom: 3px solid #2d6a4f;
+            padding-bottom: 0.3rem;
+        }
+
+        .main-content p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            color: #495057;
+        }
+
+        .scannable-list {
+            margin: 1.5rem 0;
+            padding-left: 1.2rem;
+        }
+
+        .scannable-list li {
+            margin-bottom: 0.6rem;
+            font-weight: 500;
+        }
+
+        /* SIDEBAR COLUMN */
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .widget {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border-left: 4px solid #2d6a4f;
+        }
+
+        .widget h3 {
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+            color: #1b4332;
+        }
+
+        .widget ul {
+            list-style: none;
+        }
+
+        .widget ul li {
+            margin-bottom: 0.8rem;
+            font-size: 0.9rem;
+        }
+
+        .widget ul li a {
+            color: #2d6a4f;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* 4. FOOTER REGION */
+        footer {
+            background-color: #081c15;
+            color: #adb5bd;
+            text-align: center;
+            padding: 1.5rem 5%;
+            font-size: 0.85rem;
+            margin-top: 3rem;
+        }
+
+        /* 5. RESPONSIVE MOBILE MEDIA QUERY (1-Column Collapse) */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+
+            header nav a {
+                margin: 0 0.5rem;
+            }
+
+            .container {
+                grid-template-columns: 1fr; /* Stacks layout vertically for mobile */
+                padding: 1.5rem 4%;
+            }
+
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+
+            .cta-btn {
+                width: 100%;
+                text-align: center; /* Thumb-zone full-width touch button */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- GLOBAL HEADER -->
+    <header>
+        <div class="logo">🌴 BALAYAN EXPRESS</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Culture</a>
+            <a href="#">Advisories</a>
+            <a href="#">About</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (Front-loaded lead statement) -->
+    <section class="hero">
+        <h1>Parada ng Lechon 2026: Traffic & Route Advisories</h1>
+        <p>Planning to join the festivities? Review the updated parade maps, parking zones, and safety guidelines before heading downtown.</p>
+        <a href="#advisory" class="cta-btn">View Route Map & Schedule</a>
+    </section>
+
+    <!-- MAIN BODY CONTENT AREA -->
+    <div class="container">
+        
+        <!-- MAIN ARTICLE COLUMN -->
+        <main class="main-content" id="advisory">
+            <h2>Essential Festival Reminders for Visitors</h2>
+            <p>The Municipal Tourism Office released the official operational guidelines for this year's festival. To minimize delays and secure viewing spots early, visitors should keep the following key steps in mind:</p>
+            
+            <ul class="scannable-list">
+                <li><strong>Arrive Before 7:00 AM:</strong> Major roads leading to the town plaza will close to vehicular traffic starting at 6:30 AM.</li>
+                <li><strong>Designated Parking Zones:</strong> Public parking is restricted to the municipal perimeter lots near the highway bypass.</li>
+                <li><strong>Water Protection:</strong> Secure all electronic devices in waterproof pouches due to traditional water-dousing activities along the route.</li>
+            </ul>
+
+            <p>For live updates throughout the morning, bookmark this page or follow the official departmental broadcast channel.</p>
+        </main>
+
+        <!-- SIDEBAR COLUMN -->
+        <aside class="sidebar">
+            <div class="widget">
+                <h3>📌 Quick Announcements</h3>
+                <ul>
+                    <li><a href="#">• Emergency Medical Stations Map</a></li>
+                    <li><a href="#">• Waste Management & Cleanliness Advisory</a></li>
+                    <li><a href="#">• Local Vendor Accreditation List</a></li>
+                </ul>
+            </div>
+
+            <div class="widget">
+                <h3>📰 Related Coverage</h3>
+                <p style="font-size: 0.85rem; color: #6c757d;">Read our feature on local cultural heritage and community festival traditions in Batangas.</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Balayan Cultural Express | Department of Communication Digital Publishing Lab</p>
+    </footer>
+
+</body>
+</html>
